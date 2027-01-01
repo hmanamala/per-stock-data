@@ -2602,12 +2602,12 @@
             "width": 1270
         },
         "tw-k022": {
+            "received": 0,
             "low": 0,
             "name": "196 Plain Weave",
-            "received": 0,
-            "unlimited": true,
             "weave": "plain",
-            "width": 1270
+            "width": 1270,
+            "unlimited": true
         }
     },
     "plans": {
