@@ -2578,12 +2578,12 @@
             "unlimited": true
         },
         "bgf-300": {
+            "received": 0,
             "low": 0,
             "name": "BGF plain weave 300 gsm (check roll width)",
-            "received": 0,
-            "unlimited": true,
             "weave": "plain",
-            "width": 1270
+            "width": 1270,
+            "unlimited": true
         },
         "qyxtnh6f": {
             "received": 0,
