@@ -2594,12 +2594,12 @@
             "width": 1270
         },
         "st-k022": {
+            "received": 0,
             "low": 0,
             "name": "ST-K022 spread tow",
-            "received": 0,
-            "unlimited": true,
             "weave": "spread",
-            "width": 1270
+            "width": 1270,
+            "unlimited": true
         },
         "tw-k022": {
             "received": 0,
