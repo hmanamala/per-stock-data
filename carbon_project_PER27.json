@@ -2570,12 +2570,12 @@
     },
     "stock": {
         "ax-5205": {
+            "received": 0,
             "low": 0,
             "name": "AX-5205 twill prepreg (check roll width)",
-            "received": 0,
-            "unlimited": true,
             "weave": "twill",
-            "width": 1270
+            "width": 1270,
+            "unlimited": true
         },
         "bgf-300": {
             "low": 0,
