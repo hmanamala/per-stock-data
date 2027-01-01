@@ -2586,12 +2586,12 @@
             "width": 1270
         },
         "qyxtnh6f": {
+            "received": 0,
             "low": 0,
             "name": "TW-K022",
-            "received": 0,
-            "unlimited": true,
             "weave": "twill",
-            "width": 1270
+            "width": 1270,
+            "unlimited": true
         },
         "st-k022": {
             "received": 0,
